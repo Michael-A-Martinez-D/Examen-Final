@@ -89,6 +89,13 @@ interface e0/0
 
 Se bloquea el tráfico HSRP que no viene de los puertos de los routers. Configuración aplicada: ACL
 
+```
+ip access-list extended BLOQUEAR-HSRP
+ deny udp any host 224.0.0.2 eq 1985
+ permit ip any any
+interface g0/3
+ ip access-group BLOQUEAR-HSRP in
+```
 ---
 
 ## Verificación tras la mitigación
