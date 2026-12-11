@@ -43,3 +43,7 @@ sudo tcpdump -i eth0 udp port 1985 -vv -w hsrp_captura.pcap
 sudo python3 hsrp_attack.py
 
 
+#Despues de parar el ataque y el escucha:
+
+wireshark hsrp_captura.pcap &
+
