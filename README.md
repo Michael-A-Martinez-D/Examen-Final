@@ -120,7 +120,7 @@ En R1 se comprobó con `show standby brief` durante el ataque y, opcionalmente, 
 
 ---
 
-## 7. Comparación antes y después
+## Comparación antes y después
 
 | Prueba | Sin mitigación | Con mitigación |
 |---|---|---|
