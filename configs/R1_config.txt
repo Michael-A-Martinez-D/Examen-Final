@@ -1,0 +1,21 @@
+en
+conf t
+hostname R1-20251410
+
+interface e0/0
+ ip address 14.10.10.2 255.255.255.0
+ standby 1 ip 14.10.10.1
+ standby 1 priority 110
+ standby 1 preempt
+ no shutdown
+exit
+
+
+#Despues de probar el ataque
+
+inter e0/0
+ standby 1 authentication md5 key-string Hsrp2025Seguro!
+end
+
+
+

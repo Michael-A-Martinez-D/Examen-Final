@@ -1,0 +1,11 @@
+enable
+configure terminal
+hostname SW1-20251410
+
+#Despues de probar el ataque
+ip access-list extended BLOQUEAR-HSRP
+ deny udp any host 224.0.0.2 eq 1985
+ permit ip any any
+interface g0/3
+ ip access-group BLOQUEAR-HSRP in
+end
